@@ -28,7 +28,7 @@
             <span>SYSTEM ONLINE</span>
             <strong id="clock">--:--:--</strong>
         </div>
-        <bUtton id="dispatch-open" type="bUtton"> DISPATCH MISSION</bUtton>
+        
 <script>
     function updateClock() {
             const now = new Date();
@@ -37,8 +37,47 @@
         setInterval(updateClock, 1000);
         updateClock(); 
 </script>
-        
+        <button id="Dispatch-open" type="button">DISPATCH MISSION</button>
+        <script src="script.js"></script>
 
     </header> 
+    <main class="page">
+        <section class="kpi-grid">
+            <article class="kpi-card">
+                <span> ROVERS ONLINE </span>
+                <h2 id="online-count">6</h2>
+                <p>Active rover units</p>
+            </article>
+             <article class="kpi-card">
+                <span> AVERAGE BATTERY </span>
+                <h2 id="online-count">76%</h2>
+                <p>Fleet battery level</p>
+            </article>
+             <article class="kpi-card">
+                <span> OPEN ALERTS  </span>
+                <h2 id="online-count">0</h2>
+                <p>Requires Attention</p>
+            </article>
+             <article class="kpi-card">
+                <span> DISTANCE TODAY</span>
+                <h2 id="online-count">13.6KM</h2>
+                <p>Total simulated Distance</p>
+            </article>
+        </section>
+        <section id="dashboard" class="section-heading">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Monitor all campus rover activities</p>
+            </div>
+            <span class="live-tag">●Live Monitoring</span>
+        </section>
+        <section class="panel" id="fleet">
+            <div class="panel-title">
+                <h2>Fleet Management</h2>
+                <p>Campus rover  information</p>
+            </div>
+            <input type="" id="searchInput" placeholder="Search by Rover ID..." onkeyup="filterTable()">
+        </section>
+    </main>
 </body>
 </html>
